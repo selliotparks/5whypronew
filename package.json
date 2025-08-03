@@ -1,0 +1,1 @@
+{"name": "5whypro", "version": "1.0.0", "scripts": {"dev": "vite", "build": "vite build"}, "dependencies": {}, "devDependencies": {"vite": "^4.5.0"}}
